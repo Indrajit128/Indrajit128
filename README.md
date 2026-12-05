@@ -3,16 +3,16 @@
 
 # Hey, I'm Indrajit Kshirsagar 👋
 
-### Software Developer | Full-Stack Engineer | AI & Automation
+### Software Developer | ERP Software Engineer | Android Developer | Cyber Security Expert | AI & Automation |
 
 Building digital products, intelligent applications and scalable solutions.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Developer;AI+%26+Automation+Enthusiast;Building+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=850&lines=Software+Developer;ERP+Software+Engineer;Android+Developer;Cybersecurity+Enthusiast;AI+%26+Automation+Enthusiast;Building+Intelligent+Digital+Solutions" />
 
 <br/>
 
 <a href="YOUR_PORTFOLIO_URL">Portfolio</a> •
-<a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
+<a href="www.linkedin.com/in/indrajit-kshirsagar">LinkedIn</a> •
 <a href="https://github.com/Indrajit128">GitHub</a>
 
 </div>
