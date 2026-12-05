@@ -82,26 +82,19 @@ I'm a Software Engineer passionate about building secure, scalable and intellige
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Indrajit128&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF"
-    alt="Indrajit's GitHub Statistics"
-    height="180"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Indrajit128&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF"
-    alt="Most Used Programming Languages"
-    height="180"
-  />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Indrajit128&theme=github_dark" width="100%" alt="GitHub Profile Summary"/>
 </p>
 
-<br/><br/>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Indrajit128&theme=github_dark" width="49%" alt="Repositories per Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Indrajit128&theme=github_dark" width="49%" alt="Most Commit Languages"/>
+</p>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Indrajit128&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" />
-
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Indrajit128&theme=github_dark" width="49%" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Indrajit128&theme=github_dark&utcOffset=5.5" width="49%" alt="Productive Time"/>
+</p>
 
 
 ## 📈 Contribution Activity
