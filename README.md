@@ -7,7 +7,7 @@
 
 Building digital products, intelligent applications and scalable solutions.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=850&lines=Software+Developer;ERP+Software+Engineer;Android+Developer;Cybersecurity+Enthusiast;AI+%26+Automation+Enthusiast;Building+Intelligent+Digital+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=900&lines=Software+Engineer+%7C+Full+Stack+Developer;Enterprise+ERP+%26+Business+Solutions;Android+%26+Mobile+Application+Development;Cybersecurity+%26+Secure+Systems;Artificial+Intelligence+%26+Machine+Learning;Intelligent+Automation+%26+Digital+Transformation;Engineering+Scalable+Real-World+Solutions" />
 
 <br/>
 
