@@ -84,9 +84,18 @@ I'm a Software Engineer passionate about building secure, scalable and intellige
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Indrajit128&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Indrajit128&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF" />
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Indrajit128&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF"
+    alt="Indrajit's GitHub Statistics"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Indrajit128&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF"
+    alt="Most Used Programming Languages"
+    height="180"
+  />
+</p>
 
 <br/><br/>
 
