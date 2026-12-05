@@ -19,46 +19,104 @@ Building digital products, intelligent applications and scalable solutions.
 
 ---
 
+
 ## 👨‍💻 About Me
 
-- 🔭 Working on full-stack applications and AI-powered solutions.
-- 🌱 Exploring AI, automation and scalable software architecture.
-- 💡 Interested in SaaS, CRM, ERP and intelligent applications.
-- 🎯 Focused on building practical real-world products.
+I'm a Software Engineer passionate about building secure, scalable and intelligent technology solutions across enterprise and mobile ecosystems.
 
-## ⚡ Tech Stack
+- 🏢 Exploring Enterprise Technology, ERP Systems and Business Process Automation.
+- 📱 Developing modern Android applications and mobile-first solutions.
+- 🔐 Interested in Cybersecurity, Application Security and Secure Software Engineering.
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Intelligent Automation.
+- ⚙️ Building scalable software, APIs, CRM and ERP solutions.
+- 🎯 Focused on engineering practical solutions that solve real-world problems.
+
+## ⚡ Tech Stack & Technologies
+
+### 💻 Programming & Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nextjs,nodejs,express,mongodb,postgres,html,css,tailwind,git,github,vscode&perline=8" />
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,java&theme=dark" />
+</p>
+
+### 🌐 Enterprise & Full Stack Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind&theme=dark" />
+</p>
+
+### 📱 Mobile Application Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java&theme=dark" />
+</p>
+
+### 🗄️ Databases & Enterprise Systems
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase&theme=dark" />
+</p>
+
+### 🔐 Cybersecurity & Development Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode,postman&theme=dark" />
+</p>
+
+### 🤖 AI & Automation
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&theme=dark" />
 </p>
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| BizTask | Business management platform |
-| BizLeap CRM | Lead management and automation |
-| IRIS | Financial irregularity detection |
-| PsychePalsHealth | AI-powered mental wellness platform |
+| Project | Domain | Description |
+|---|---|---|
+| **BizTask** | Enterprise Technology | Business management and workflow platform |
+| **BizLeap CRM** | CRM & Automation | Lead management and business process automation |
+| **IRIS** | AI & Financial Technology | Intelligent financial irregularity detection |
+| **PsychePalsHealth** | AI & Healthcare Technology | AI-powered mental wellness and support platform |
+| **DeepFake Detection** | AI & Cybersecurity | Deepfake media detection and analysis |
+| **Carbon Footprint Optimization** | Green Technology | Technology-driven sustainability solutions |
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Indrajit128&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Indrajit128&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Indrajit128&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Indrajit128&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Indrajit128&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Indrajit128&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" />
 
 </div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Indrajit128&bg_color=0D1117&color=00E5FF&line=00B8D9&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+## 🎯 Professional Focus
+
+- Enterprise Resource Planning (ERP)
+- Enterprise Software & Business Solutions
+- Android & Mobile Application Development
+- Cybersecurity & Secure Application Development
+- Artificial Intelligence & Machine Learning
+- Intelligent Automation & Digital Transformation
+- Scalable Backend & API Architecture
 
 ---
 
 <div align="center">
 
-### Let's Build Something Amazing 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:483D8B&height=100&section=footer" />
+### 💡 Engineering Technology. Securing Innovation. Automating the Future.
 
 </div>
+
