@@ -12,7 +12,7 @@ Building digital products, intelligent applications and scalable solutions.
 <br/>
 
 <a href="YOUR_PORTFOLIO_URL">Portfolio</a> •
-<a href="www.linkedin.com/in/indrajit-kshirsagar">LinkedIn</a> •
+<a href=["www.linkedin.com/in/indrajit-kshirsagar"](https://www.linkedin.com/in/indrajit-kshirsagar/)>LinkedIn</a> •
 <a href="https://github.com/Indrajit128">GitHub</a>
 
 </div>
