@@ -100,12 +100,19 @@ I'm a Software Engineer passionate about building secure, scalable and intellige
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/00E5FF/Indrajit128" alt="GitHub Contribution Calendar" width="100%">
+  <img
+    src="https://ghchart.rshah.org/00E5FF/Indrajit128"
+    alt="Indrajit GitHub Contribution Calendar"
+    width="100%"
+  />
 </p>
 
-
 <p align="center">
-  <img src="https://github-readme-streak-stats.demolab.com?user=Indrajit128&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" width="70%" />
+  <img
+    src="https://streak-stats.demolab.com/?user=Indrajit128&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=00E5FF&dates=FFFFFF"
+    alt="Indrajit GitHub Contribution Streak"
+    width="70%"
+  />
 </p>
 
 
